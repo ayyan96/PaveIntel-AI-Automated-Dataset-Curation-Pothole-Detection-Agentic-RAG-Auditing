@@ -1,0 +1,32 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+*service-account*.json
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Private working data and generated runs. Submission traces live in demo/.
+/data/images/
+/collected/
+/outputs/
+/runs/
+
+# Include only the finished, signature-matched document index.
+/vector_store/*
+!/vector_store/vectors.json

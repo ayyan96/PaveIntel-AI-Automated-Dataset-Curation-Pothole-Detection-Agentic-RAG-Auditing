@@ -1,0 +1,45 @@
+{
+    "model_name": "Custom PotholeDetector",
+    "architecture": "Custom single-stage CNN",
+    "trained_from_scratch": true,
+    "image_size": 640,
+    "num_classes": 1,
+    "class_names": [
+        "pothole"
+    ],
+    "best_epoch": 13,
+    "best_validation_loss": 2.2531110286712646,
+    "training_images": 930,
+    "validation_images": 20,
+    "testing_images": 19,
+    "test_ground_truth_objects": 26,
+    "confidence_threshold": 0.9,
+    "nms_threshold": 0.45,
+    "metrics": {
+        "true_positives": 6,
+        "false_positives": 7,
+        "false_negatives": 20,
+        "precision": 0.46153846153846156,
+        "recall": 0.23076923076923078,
+        "f1_score": 0.30769230769230776,
+        "mean_matched_iou": 0.6520033578077952,
+        "confidence_threshold": 0.9,
+        "iou_threshold": 0.5,
+        "mAP_50_95": 0.0655068848208626,
+        "mAP_50": 0.2537052793964836,
+        "mAP_75": 0.0033003300330033,
+        "mAP_small": 0.0,
+        "mAP_medium": 0.09810951348606033,
+        "mAP_large": 0.09131093683942372,
+        "AR_100": 0.18846153846153843
+    },
+    "benchmark": {
+        "device": "Tesla T4",
+        "average_latency_ms": 11.52725613003895,
+        "p95_latency_ms": 11.844505749331802,
+        "estimated_fps": 86.75091354950409,
+        "batch_size": 1,
+        "benchmark_runs": 100
+    },
+    "evaluation_limitation": "Test annotations were generated using Grounding DINO. Independent manual verification is recommended."
+}

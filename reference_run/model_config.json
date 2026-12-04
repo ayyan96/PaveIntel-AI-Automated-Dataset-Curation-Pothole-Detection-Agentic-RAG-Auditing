@@ -1,0 +1,37 @@
+{
+    "architecture": "PotholeDetector",
+    "input_shape": [
+        3,
+        640,
+        640
+    ],
+    "image_size": 640,
+    "grid_size": 20,
+    "num_anchors": 3,
+    "anchors": [
+        [
+            64.5859146118164,
+            39.61531066894531
+        ],
+        [
+            121.36753845214844,
+            90.00872802734375
+        ],
+        [
+            450.7678527832031,
+            302.0481872558594
+        ]
+    ],
+    "class_names": [
+        "pothole"
+    ],
+    "confidence_threshold": 0.9,
+    "nms_threshold": 0.45,
+    "preprocessing": {
+        "color_format": "RGB",
+        "resize": "OpenCV direct resize",
+        "normalization": "Pixel values divided by 255"
+    },
+    "output_bbox_format": "XYXY",
+    "best_epoch": 13
+}

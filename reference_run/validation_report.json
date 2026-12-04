@@ -1,0 +1,10 @@
+{
+    "total_input_images": 200,
+    "coco_images": 194,
+    "total_annotations": 255,
+    "categories": 1,
+    "images_requiring_review": 6,
+    "total_errors": 0,
+    "errors": [],
+    "validation_passed": true
+}

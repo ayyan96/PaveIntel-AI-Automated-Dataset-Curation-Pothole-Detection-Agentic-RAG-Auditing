@@ -1,0 +1,34 @@
+{
+    "architecture": "PotholeDetector",
+    "image_size": 640,
+    "grid_size": 20,
+    "num_anchors": 3,
+    "num_classes": 1,
+    "class_names": [
+        "pothole"
+    ],
+    "anchors": [
+        [
+            64.5859146118164,
+            39.61531066894531
+        ],
+        [
+            121.36753845214844,
+            90.00872802734375
+        ],
+        [
+            450.7678527832031,
+            302.0481872558594
+        ]
+    ],
+    "box_loss": "CIoU",
+    "objectness_loss": "Balanced Focal BCE",
+    "box_loss_weight": 5.0,
+    "objectness_loss_weight": 1.0,
+    "focal_gamma": 2.0,
+    "negative_weight": 0.5,
+    "assigned_objects": 1206,
+    "skipped_objects": 0,
+    "assignment_rate": 100.0,
+    "trained": false
+}

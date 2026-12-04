@@ -159,7 +159,9 @@ The archived evaluation used a Tesla T4. A local CPU inference check strictly lo
 
 ![Historical training and validation curves](reference_run/training_curves.png)
 
-![Historical annotated samples and detector prediction comparison](reference_run/evaluation/prediction_comparison.png)
+![Four historical pothole examples with Grounding DINO boxes on the left and detector predictions on the right](demo/pothole_comparison.png)
+
+The figure shows four selected road scenes. The reported metrics cover all 19 historical test images, including the vehicle scenes omitted from this view.
 
 ## Phase 3 — Agentic RAG auditor
 
